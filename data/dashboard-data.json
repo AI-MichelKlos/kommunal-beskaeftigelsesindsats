@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Kommunal beskæftigelsesindsats",
-    "updated": "30. november 2026",
-    "retrievedAt": "2026-11-30T21:23:41+01:00",
+    "updated": "1. december 2026",
+    "retrievedAt": "2026-12-01T22:03:50+01:00",
     "source": "Jobindsats.dk / STAR",
     "sourceStatus": {
       "unemployment": {
@@ -10,7 +10,7 @@
         "source": "Jobindsats.dk / STAR",
         "dataset": "y25i01",
         "latestPeriod": "2026M10",
-        "checkedAt": "2026-11-30T21:23:41+01:00",
+        "checkedAt": "2026-12-01T22:03:50+01:00",
         "note": "Faktisk registerbaseret ledighed. Ikke sæsonkorrigeret på kommuneniveau."
       },
       "unemploymentNational": {
@@ -18,7 +18,7 @@
         "source": "Jobindsats.dk / STAR",
         "dataset": "y25i01",
         "latestPeriod": "2026M10",
-        "checkedAt": "2026-11-30T21:23:41+01:00",
+        "checkedAt": "2026-12-01T22:03:50+01:00",
         "note": "Officielt landstal fra samme Jobindsats-måling."
       },
       "longterm": {
@@ -26,7 +26,7 @@
         "source": "Jobindsats.dk / STAR",
         "dataset": "y25i09",
         "latestPeriod": "2026M10",
-        "checkedAt": "2026-11-30T21:23:41+01:00",
+        "checkedAt": "2026-12-01T22:03:50+01:00",
         "note": ""
       },
       "longtermNational": {
@@ -34,7 +34,7 @@
         "source": "Jobindsats.dk / STAR",
         "dataset": "y25i09",
         "latestPeriod": "2026M10",
-        "checkedAt": "2026-11-30T21:23:41+01:00",
+        "checkedAt": "2026-12-01T22:03:50+01:00",
         "note": ""
       },
       "cashAssistance": {
@@ -42,7 +42,7 @@
         "source": "Jobindsats.dk / STAR",
         "dataset": "y60a02",
         "latestPeriod": "2026M10",
-        "checkedAt": "2026-11-30T21:23:41+01:00",
+        "checkedAt": "2026-12-01T22:03:50+01:00",
         "note": "Kontanthjælp opgjort som personer, fuldtidspersoner og andele."
       },
       "cashVisitation": {
@@ -50,7 +50,7 @@
         "source": "Jobindsats.dk / STAR",
         "dataset": "y60a02",
         "latestPeriod": "2026M10",
-        "checkedAt": "2026-11-30T21:23:41+01:00",
+        "checkedAt": "2026-12-01T22:03:50+01:00",
         "note": "Seneste fordeling af fuldtidspersoner efter visitationskategori."
       },
       "activation": {
@@ -64,7 +64,7 @@
         "source": "Jobindsats.dk / STAR",
         "dataset": "y60c02",
         "latestPeriod": "2026M10",
-        "checkedAt": "2026-11-30T21:23:41+01:00",
+        "checkedAt": "2026-12-01T22:03:50+01:00",
         "note": "Aktiveringsforløb for visitationskategori i alt, både jobparate og ikke-jobparate, fordelt på overordnede tilbudstyper."
       },
       "ordinaryHours": {
@@ -72,7 +72,7 @@
         "source": "Jobindsats.dk / STAR",
         "dataset": "y60j01",
         "latestPeriod": "2026M09",
-        "checkedAt": "2026-11-30T21:23:41+01:00",
+        "checkedAt": "2026-12-01T22:03:50+01:00",
         "note": "Kontanthjælpsmodtagere med ordinære løntimer i måneden."
       }
     },
@@ -91,7 +91,7 @@
       "failed": [
         "activation"
       ],
-      "checkedAt": "2026-11-30T21:23:41+01:00"
+      "checkedAt": "2026-12-01T22:03:50+01:00"
     }
   },
   "municipalities": {

@@ -1,5 +1,5 @@
 status: fejl
-tid_utc: 2026-11-30T20:23:39Z
-dato_dk: 2026-11-30
+tid_utc: 2026-12-01T21:03:50Z
+dato_dk: 2026-12-01
 trin: opdatering
 fejl: OK: personlig visning og kontaktmail er opdateret i Kommuneindsigt Opdateret: partial. Kommuner: 98. Nationale sektioner: 6 Traceback (most recent call last): File "/home/runner/work/kommunal-beskaeftigelsesindsats/kommunal-beskaeftigelsesindsats/scripts/validate_dashboard.py", line 12, in <module> assert state=='ok', f'Aktive kilder er ikke fuldt opdateret: {state}' ^^^^^^^^^^^ AssertionError: Aktive kilder er ikke fuldt opdateret: partial 
